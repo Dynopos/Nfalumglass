@@ -507,6 +507,17 @@
   .faq-item[open] summary::after{content:"−";}
   .faq-item p{font-size:0.92rem; color:#4a4f54; margin-top:12px; max-width:640px;}
 
+  /* ---------- ARTIKEL ---------- */
+  .article-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:28px; margin-top:44px;}
+  .article-card{display:block; background:#fff; border:1px solid var(--line-dark); border-radius:2px; overflow:hidden; transition:box-shadow .2s;}
+  .article-card:hover{box-shadow:0 8px 24px rgba(0,0,0,0.1);}
+  .article-card img{aspect-ratio:16/10; height:auto;}
+  .article-card-body{padding:20px;}
+  .article-card-body h3{font-size:1.05rem; margin-bottom:8px; line-height:1.35; color:var(--ink);}
+  .article-card-body p{font-size:0.88rem; color:#4a4f54; margin-bottom:14px;}
+  .article-card-body .read-more{font-family:'Space Mono'; font-size:0.78rem; color:var(--green); text-transform:uppercase; letter-spacing:0.05em;}
+  @media(max-width:860px){ .article-grid{grid-template-columns:1fr;} }
+
   /* ---------- CONTACT CTA ---------- */
   .cta-block{
     background:var(--green);
@@ -1002,6 +1013,44 @@
         <summary>Apakah jenis produk aluminium &amp; kaca yang ditawarkan?</summary>
         <p>Shopfront, kabinet dapur, casement window, sliding door, tempered glass, rak custom, partition office, pintu lipat/folding glass, dan dinding tempered glass untuk bangunan komersial.</p>
       </details>
+    </div>
+  </div>
+</section>
+
+<section id="artikel" class="dark-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow" style="color:var(--green-light);">Artikel</div>
+        <h2>Tips &amp; panduan alumglass Kelantan.</h2>
+      </div>
+      <p class="lede">Kongsi ilmu supaya anda buat keputusan yang tepat sebelum tempah kerja aluminium &amp; kaca.</p>
+    </div>
+    <div class="article-grid">
+      <a class="article-card" href="artikel/panduan-pilih-kedai-alumglass-kelantan.html">
+        <img src="assets/hero-house-day.jpg" alt="Panduan pilih kedai alumglass Kelantan">
+        <div class="article-card-body">
+          <h3>Panduan Pilih Kedai Alumglass Kelantan Yang Dipercayai</h3>
+          <p>Apa yang perlu anda check sebelum tempah shopfront, casement window atau tempered glass.</p>
+          <span class="read-more">Baca Selanjutnya →</span>
+        </div>
+      </a>
+      <a class="article-card" href="artikel/kelebihan-shopfront-aluminium-kelantan.html">
+        <img src="assets/produk-swingdoor2.jpg" alt="Kelebihan shopfront aluminium untuk perniagaan di Kelantan">
+        <div class="article-card-body">
+          <h3>5 Kelebihan Shopfront Aluminium Untuk Perniagaan di Kelantan</h3>
+          <p>Kenapa makin ramai peniaga pilih shopfront aluminium &amp; kaca untuk kedai mereka.</p>
+          <span class="read-more">Baca Selanjutnya →</span>
+        </div>
+      </a>
+      <a class="article-card" href="artikel/pasang-dulu-baru-bayar-tanpa-deposit.html">
+        <img src="assets/proses-tukang.jpg" alt="Pasang dulu baru bayar tanpa deposit alumglass Kelantan">
+        <div class="article-card-body">
+          <h3>Kenapa "Pasang Dulu, Baru Bayar" Jadi Trend Alumglass Kelantan</h3>
+          <p>Model tanpa deposit semakin popular — ini sebab ia beri ketenangan fikiran kepada pelanggan.</p>
+          <span class="read-more">Baca Selanjutnya →</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
